@@ -1,6 +1,6 @@
 cask "emerald-core" do
   version "0.1.0"
-  sha256 "2f24c82de5838339bc39d79bf682b45d160f5741146cb6a9bc2af94d061f6152"
+  sha256 "f5388edb6056fe2f9a7e3d754bad5f5fe161a04e2cdce899afc5e43a7b16e1eb"
 
   url "https://github.com/AbletonPilot/emerald-core/releases/download/v#{version}/EmeraldCore-#{version}.dmg"
   name "Emerald Core"
